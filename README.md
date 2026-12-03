@@ -11,9 +11,19 @@
 
 ## 주요 화면
 
+촬영은 헤드레스트에 고정한 휴대폰으로 합니다. 거치 방식과 촬영 각도는 [서버 README](https://github.com/hjiwoong/final_project_api#사람-검출-모델)에 있습니다.
+
 ### 기사 앱 (관리자 계정)
 
 하단 탭: 홈 · 운행 기록 · 출결 확인 · 알림 · 설정
+
+| 운행 시작 | 탑승 지도 | 정상 판정 |
+|:---:|:---:|:---:|
+| <img src="docs/images/driver-home.jpg" width="200" alt="운행 시작"> | <img src="docs/images/driver-boarding-map.jpg" width="200" alt="탑승 지도"> | <img src="docs/images/driver-result-normal.jpg" width="200" alt="정상 판정"> |
+
+| 미하차 의심 | 사유 입력 후 종료 | 안전 확인 안내 |
+|:---:|:---:|:---:|
+| <img src="docs/images/driver-result-suspect.jpg" width="200" alt="미하차 의심"> | <img src="docs/images/driver-end-reason.jpg" width="200" alt="사유 입력 후 종료"> | <img src="docs/images/driver-alert-guide.jpg" width="200" alt="안전 확인 안내"> |
 
 | 화면 | 내용 |
 |---|---|
@@ -29,6 +39,14 @@
 ### 학부모 앱
 
 하단 탭: 홈 · 알림 · 설정
+
+| 홈 | 버스 운행 현황 | 알림 |
+|:---:|:---:|:---:|
+| <img src="docs/images/parent-home.jpg" width="200" alt="홈"> | <img src="docs/images/parent-bus-status.jpg" width="200" alt="버스 운행 현황"> | <img src="docs/images/parent-alerts.jpg" width="200" alt="알림"> |
+
+| 결석 신청 | AI 챗봇 |
+|:---:|:---:|
+| <img src="docs/images/parent-absence.jpg" width="200" alt="결석 신청"> | <img src="docs/images/parent-chatbot.jpg" width="200" alt="AI 챗봇"> |
 
 | 화면 | 내용 |
 |---|---|
